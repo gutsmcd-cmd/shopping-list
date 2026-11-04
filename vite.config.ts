@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/kaimono-memo/',
-        name: '買い物メモ',
-        short_name: '買い物メモ',
+        name: 'Shopping List',
+        short_name: 'Shopping',
         description:
           'お店で使う買い物メモ。無料・広告なし・ログイン不要・オフライン。A shopping list for the store. Free, no ads, no login, offline.',
         lang: 'ja',
