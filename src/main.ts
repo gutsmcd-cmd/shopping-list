@@ -12,7 +12,7 @@ interface Item { id: string; text: string; qty: string; aisle: Aisle; done: bool
 interface ShopList { id: string; name: string; items: Item[] }
 interface State { lang: Lang; lists: ShopList[]; activeId: string; draftAisle: Aisle }
 
-let state: State = { lang: 'ja', lists: [], activeId: '', draftAisle: '' };
+let state: State = { lang: 'en', lists: [], activeId: '', draftAisle: '' };
 let t: Dict = dicts.ja;
 let draftName = '';
 let draftQty = '';
@@ -47,7 +47,7 @@ function normalize(raw: unknown): State {
       lists.push({ id: r.id, name: typeof r.name === 'string' ? r.name : '', items });
     }
   }
-  const lang = isLang(o.lang) ? o.lang : 'ja';
+  const lang = isLang(o.lang) ? o.lang : 'en';
   if (!lists.length) lists.push(blankList(lang === 'ja' ? '買い物' : 'Shopping'));
   const activeId = lists.some((l) => l.id === o.activeId) ? String(o.activeId) : lists[0].id;
   return { lang, lists, activeId, draftAisle: isAisle(o.draftAisle) ? o.draftAisle : '' };

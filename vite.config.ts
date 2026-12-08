@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Shopping List',
         short_name: 'Shopping',
         description:
-          'お店で使う買い物メモ。無料・広告なし・ログイン不要・オフライン。A shopping list for the store. Free, no ads, no login, offline.',
-        lang: 'ja',
+          'A shopping list for the store. Free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#3F6212',
         background_color: '#F7F8F2',
         display: 'standalone',
