@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/kaimono-memo/',
+        id: '/shopping-list/',
         name: 'Shopping List',
         short_name: 'Shopping',
         description:
